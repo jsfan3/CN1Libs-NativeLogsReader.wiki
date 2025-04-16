@@ -4,7 +4,7 @@ This page documents the steps to resolve common build and IDE warnings encounter
 
 When working with CN1Lib in Eclipse, you might run into the following issues:
 
-- **Compilation Errors:** Despite the project compiling correctly from the command line (using a Bash script), Eclipse might report errors such as `The import net cannot be resolved` during compilation.
+- **Compilation Errors:** Despite the project compiling correctly from the command line, Eclipse might report errors such as `The import net cannot be resolved` during compilation.
 - **IDE Warnings:** Even after successful compilation, warnings may persist in the IDE, causing concern even though they do not affect the final build.
 
 The steps below describe how these issues were diagnosed and resolved.
@@ -23,7 +23,8 @@ Since the project is built using Maven, it is essential to ensure that Eclipse h
 3. **Apply and Confirm:**  
    After updating, Eclipse should be able to locate the dependencies correctly, and the primary compilation errors should be resolved.
 
-![](https://www.informatica-libera.net/files/Github%202025-04-16%20-%20%20Update%20Maven%20project.png)
+![Github 2025-04-16 -  Update Maven project](https://github.com/user-attachments/assets/4ced4d18-1e6e-4d7d-ae2f-f3ffdb030b19)
+
 
 ## Step 2: Resolve IDE Warning "The import net cannot be resolved"
 
@@ -46,5 +47,6 @@ Even after updating Maven, you may notice a warning in the IDE regarding the pac
 
    This step ensures that the library containing the `net` package is visible to the Eclipse incremental compiler.
 
-![](https://www.informatica-libera.net/files/Github%202025-04-16%20-%20Java%20Build%20Path.png)
+![Github 2025-04-16 - Java Build Path](https://github.com/user-attachments/assets/2ccdefb3-8a2d-4df2-bc7f-3f9270f82055)
+
 
